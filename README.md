@@ -19,11 +19,22 @@
 <a href="https://www.instagram.com/novatrix.llc/"><img src="https://img.shields.io/badge/Instagram-Novatrix-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
 <a href="https://yassineoularbi.github.io"><img src="https://img.shields.io/badge/Portfolio-Explore-16A085?style=for-the-badge&logo=vercel&logoColor=white"/></a>
 
+<br/>
+
+**Current account:** [@yassineoularbi4](https://github.com/yassineoularbi4) · **Legacy account:** [@YassineOularbi](https://github.com/YassineOularbi) (locked)
+
 <br/><br/>
 
 <img src="https://komarev.com/ghpvc/?username=yassineoularbi4&label=PROFILE%20VIEWS&color=16A085&style=flat-square" alt="Profile views"/>
 
 </div>
+
+---
+
+> [!WARNING]
+> The legacy GitHub account **[@YassineOularbi](https://github.com/YassineOularbi)** is **locked**.
+> We moved to **[@yassineoularbi4](https://github.com/yassineoularbi4)** - this is the current
+> account. The legacy repositories are mirrored here.
 
 ---
 
@@ -510,6 +521,7 @@ I'm interested in meaningful collaborations, ambitious projects, technology inno
 
 <a href="https://github.com/yassineoularbi4"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 <a href="https://novatrix.framer.ai/"><img src="https://img.shields.io/badge/Website-0D4D43?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/></a>
+<a href="https://novatrix.llc/"><img src="https://img.shields.io/badge/Domain-novatrix.llc-16A085?style=for-the-badge&logo=internetcomputer&logoColor=white" alt="Domain"/></a>
 <a href="https://www.instagram.com/novatrix.llc/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
 <a href="https://yassineoularbi.github.io"><img src="https://img.shields.io/badge/Portfolio-16A085?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
 
